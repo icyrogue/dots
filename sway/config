@@ -18,6 +18,11 @@ set $term foot
 # Your preferred application launcher
 set $menu wofi run --show drun
 
+input type:keyboard {
+    xkb_layout us,ru
+    xkb_options grp:rctrl_toggle
+}
+
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
