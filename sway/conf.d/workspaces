@@ -1,0 +1,13 @@
+bindsym $mod+e workspace e
+bindsym $mod+q workspace q
+bindsym $mod+g workspace g
+bindsym $mod+f workspace f
+bindsym $mod+t workspace t
+
+
+# Move focused container to workspace
+bindsym $mod+Shift+e move container to workspace e
+bindsym $mod+Shift+q move container to workspace q
+bindsym $mod+Shift+g move container to workspace g
+bindsym $mod+Shift+f move container to workspace f
+bindsym $mod+Shift+t move container to workspace t
